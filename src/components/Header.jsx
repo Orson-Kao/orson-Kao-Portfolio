@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 
 function Header() {
   return (
-    <header className="bg-yellow-300 text-amber-800 p-4">
+    <header className="bg-mauve-600 text-white p-4">
       <nav className="flex gap-6">
         
         <Link to="/">Home</Link>
