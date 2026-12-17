@@ -5,7 +5,7 @@ function About() {
   return (
    <div className="bg-mauve-300 p-8">
   <h2 className=" bg-mauve-300 text-3xl font-bold mb-6">About Me</h2>
-  <div className="grid grid-cols-3 gap-6">
+  <div className="grid grid-cols-3 gap-6 flex flex-col items-center justify-center min-h-screen">
   {abouts.map(about => (
     <AboutCard
       key={about.title}
