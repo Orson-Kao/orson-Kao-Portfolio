@@ -10,7 +10,7 @@ function Home() {
      
       <h1 className="text-5xl  font-bold">Orson Kao</h1>
      
-      <p className="text-xl">This is my portfolio, <br></br> all of my work is here.<br></br> 
+      <p className="text-xl">This is my portfolio,<br></br> all of my work is here.<br></br> 
         Check me out! Thanks!
 
 </p>

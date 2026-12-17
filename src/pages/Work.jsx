@@ -5,7 +5,7 @@ function Work() {
   return (
     <div className=" bg-mauve-300 p-8">
       <h2 className="text-3xl font-bold mb-6">My Work</h2>
-      <div className="grid grid-cols-2 gap-6">
+      <div className="grid grid-cols-3 gap-6">
         {projects.map(project => (
           <ProjectCard
             key={project.title}
@@ -13,6 +13,7 @@ function Work() {
             date={project.date}
             description={project.description}
             image={project.image}
+            link={project.link}
             repo={project.repo}
           />
         ))}
